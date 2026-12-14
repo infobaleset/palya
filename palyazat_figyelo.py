@@ -43,7 +43,7 @@ FORRASOK = [
     {"nev": "NKFIH", "url": "https://nkfih.gov.hu/palyazoknak/palyazatok/aktualis-felhivasok", "tipus": "html",
      "profil": "muszaki", "link_minta": r"palyazati-felhivas|/nkfi-alap/[^/]+/?$"},
     {"nev": "Vállalkozz Digitálisan", "url": "https://vallalkozzdigitalisan.hu/", "tipus": "html",
-     "profil": "vallalkozas", "link_minta": r"palyazat|tamogatas"},
+     "profil": "vallalkozas", "link_minta": r"palyazat|tamogatas", "rovid_cim": True},
     {"nev": "Bethlen Gábor Alapkezelő (NEA stb.)", "url": "https://bgazrt.hu/tamogatasok/nemzeti-egyuttmukodesi-alap/",
      "tipus": "html", "profil": "nonprofit", "link_minta": r"felhivas|kiiras|palyazat"},
     {"nev": "Bethlen Gábor Alapkezelő", "url": "https://bgazrt.hu/", "tipus": "html", "link_minta": r"felhivas|kiiras|palyazat"},
@@ -258,7 +258,7 @@ def profilok(elem, forras):
         return []
     if any(tartalmaz(norm(elem["link"]), s.replace(" ", "-")) for s in NEM_RELEVANS):
         return []
-    if len(elem["cim"].split()) < 4:
+    if len(elem["cim"].split()) < 4 and not forras.get("rovid_cim"):
         return []  # „Aktuális pályázatok”, „Pályázati felhívások” és hasonló gyűjtőoldalak
     ev = datetime.now().year
     evek = [int(e) for e in re.findall(r"(?<!\d)(20\d\d)(?!\d)", szoveg + " " + elem["link"])]
