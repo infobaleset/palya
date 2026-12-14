@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Pályázat-figyelő</title>
+<meta name="theme-color" content="#1f5f8b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pályázatok">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --bg: #f5f7fa; --panel: #ffffff; --line: #e1e6ee;
+    --text: #16202e; --muted: #5d6a7c; --blue: #1f5f8b; --blue-soft: #e2edf6;
+    --green: #1e7b4f; --green-soft: #ddf2e7; --amber: #9a6a00; --amber-soft: #fbf0d4;
+    --red: #b3372f; --red-soft: #f9e1df; --purple: #6a3fa0; --purple-soft: #ece3f7; --gray-soft: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f151d; --panel: #17202b; --line: #2a3644;
+      --text: #e6ebf2; --muted: #93a0b2; --blue: #6fb0e0; --blue-soft: #1b2e40;
+      --green: #5fcf95; --green-soft: #173527; --amber: #e8b94e; --amber-soft: #3a2f14;
+      --red: #f08a80; --red-soft: #3d1f1d; --purple: #b99ae6; --purple-soft: #2c2240; --gray-soft: #222c38;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f151d; --panel: #17202b; --line: #2a3644;
+    --text: #e6ebf2; --muted: #93a0b2; --blue: #6fb0e0; --blue-soft: #1b2e40;
+    --green: #5fcf95; --green-soft: #173527; --amber: #e8b94e; --amber-soft: #3a2f14;
+    --red: #f08a80; --red-soft: #3d1f1d; --purple: #b99ae6; --purple-soft: #2c2240; --gray-soft: #222c38;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 Figtree, system-ui, sans-serif; }
+  h1, h2 { font-family: "Bricolage Grotesque", Figtree, sans-serif; margin: 0; }
+  h1 { font-size: 26px; } h2 { font-size: 17px; margin-bottom: 10px; }
+  .keret { max-width: 1040px; margin: 0 auto; padding: 20px 16px 60px; }
+  button, select, input { font: inherit; color: var(--text); }
+  button { background: var(--blue); color: #fff; border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 600; cursor: pointer; }
+  button.masodlagos { background: var(--panel); color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+  input, select { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
+  #belepes { max-width: 360px; margin: 12vh auto 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; }
+  #belepes h1 { margin-bottom: 4px; } #belepes p { color: var(--muted); margin: 0 0 18px; }
+  #belepes-urlap { display: grid; gap: 10px; }
+  .marad { font-size: 14px; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+  .marad input { width: auto; padding: 0; }
+  #belepes-hiba { color: var(--red); min-height: 22px; font-size: 14px; margin-top: 8px; }
+  .telepites-tipp { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  #tartalom { display: none; }
+  .fejlec { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  .alcim { color: var(--muted); font-size: 14px; }
+  .gombok { display: flex; gap: 8px; flex-wrap: wrap; }
+  .statok { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .stat b { display: block; font: 700 28px "Bricolage Grotesque", sans-serif; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .stat.zold b { color: var(--green); } .stat.lila b { color: var(--purple); } .stat.piros b { color: var(--red); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+  #idovonal { width: 100%; height: auto; display: block; }
+  #idovonal .oszlop { fill: var(--blue); opacity: .35; } #idovonal .oszlop.zold { fill: var(--green); opacity: 1; }
+  #idovonal text { fill: var(--muted); font-size: 11px; }
+  #idovonal line { stroke: var(--line); }
+  .szurok { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; align-items: center; }
+  .chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 14px; cursor: pointer; color: var(--text); font-weight: 500; display: inline-flex; align-items: center; }
+  .chip.aktiv { background: var(--blue); border-color: var(--blue); color: #fff; }
+  #kereses { flex: 1; min-width: 200px; }
+  .lista { display: grid; gap: 12px; margin-top: 8px; }
+  article { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  article.lejart { opacity: .55; }
+  article h3 { margin: 0 0 6px; font-size: 16px; line-height: 1.35; }
+  article h3 a { color: var(--text); text-decoration: none; } article h3 a:hover { color: var(--blue); text-decoration: underline; }
+  .cimkek { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .cimkek span { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--gray-soft); color: var(--muted); font-weight: 600; }
+  .cimkek .o0 { background: var(--green-soft); color: var(--green); } .cimkek .o1 { background: var(--amber-soft); color: var(--amber); }
+  .cimkek .o3 { background: var(--red-soft); color: var(--red); } .cimkek .eszkoz { background: var(--purple-soft); color: var(--purple); }
+  .cimkek .hat { background: var(--blue-soft); color: var(--blue); } .cimkek .surgos { background: var(--red-soft); color: var(--red); }
+  dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 3px 10px; font-size: 14px; }
+  dt { color: var(--muted); font-weight: 600; } dd { margin: 0; }
+  .forras { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  .ures { text-align: center; color: var(--muted); padding: 30px; }
+  @media (max-width: 700px) {
+    .statok { grid-template-columns: repeat(2, 1fr); }
+    dl { grid-template-columns: 1fr; } dt { margin-top: 4px; }
+    h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="keret">
+
+<div id="belepes">
+  <h1>Pályázat-figyelő</h1>
+  <p>Jelentkezz be a pályázati lehetőségek megtekintéséhez.</p>
+  <form id="belepes-urlap" autocomplete="on">
+    <input type="text" id="felhasznalonev" name="username" placeholder="Felhasználónév" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <input type="password" id="jelszo" name="password" placeholder="Jelszó" autocomplete="current-password" required>
+    <label class="marad"><input type="checkbox" id="maradjak" checked> Maradjak bejelentkezve ezen az eszközön</label>
+    <button type="submit" id="belepes-gomb">Bejelentkezés</button>
+  </form>
+  <div id="belepes-hiba"></div>
+  <div id="telepites-tipp" class="telepites-tipp"></div>
+</div>
+
+<div id="tartalom">
+  <div class="fejlec">
+    <div>
+      <h1>Pályázati lehetőségek</h1>
+      <div class="alcim" id="frissitve"></div>
+    </div>
+    <div class="gombok">
+      <button type="button" class="masodlagos" id="telepit-gomb" hidden>📱 Telepítés</button>
+      <button type="button" class="masodlagos" id="tema-gomb">Sötét / világos</button>
+      <button type="button" class="masodlagos" id="kilepes">Kijelentkezés</button>
+    </div>
+  </div>
+
+  <div class="statok" id="statok"></div>
+
+  <div class="panel">
+    <h2>Közelgő határidők (következő 12 hét)</h2>
+    <svg id="idovonal" viewBox="0 0 720 180" role="img" aria-label="Határidők hetenként"></svg>
+  </div>
+
+  <div class="szurok" id="profil-szurok"></div>
+  <div class="szurok">
+    <select id="onresz-szuro" aria-label="Önrész">
+      <option value="">Minden önrész</option>
+      <option value="0">🟢 Csak önrész nélküliek</option>
+      <option value="1">🟢🟡 Önrész nélküli vagy kevés</option>
+    </select>
+    <select id="rendezes" aria-label="Rendezés">
+      <option value="hatarido">Határidő szerint</option>
+      <option value="uj">Legújabb elöl</option>
+      <option value="onresz">Önrész szerint</option>
+    </select>
+    <label class="chip"><input type="checkbox" id="lejartak" style="width:auto;padding:0;margin-right:6px"> Lejártak is</label>
+    <input type="search" id="kereses" placeholder="Keresés a címben, leírásban…">
+  </div>
+  <div class="lista" id="lista"></div>
+</div>
+
+</div>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  const TAROLO = "palyazat-belepes";
+  let adat = null, profilSzuro = "";
+
+  // ── Téma ──
+  try { const t = localStorage.getItem("palyazat-tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  $("tema-gomb").onclick = () => {
+    const sotet = document.documentElement.dataset.theme === "dark" ||
+      (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.dataset.theme = sotet ? "light" : "dark";
+    try { localStorage.setItem("palyazat-tema", document.documentElement.dataset.theme); } catch (e) {}
+  };
+
+  // ── Visszafejtés: felhasználónév+jelszó → titkos RSA-kulcs → adat-kulcs → adat ──
+  async function visszafejt(fh, jelszo) {
+    const [kulcs, csomag] = await Promise.all([
+      fetch("kulcs.json", { cache: "no-store" }).then((r) => r.json()),
+      fetch("adatok.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("nincs-adat"); return r.json(); }),
+    ]);
+    const alap = await crypto.subtle.importKey("raw", new TextEncoder().encode(fh + ":" + jelszo), "PBKDF2", false, ["deriveKey"]);
+    const jelszoKulcs = await crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: b64(kulcs.so), iterations: kulcs.iteracio, hash: "SHA-256" },
+      alap, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    let titkosNyers;
+    try {
+      titkosNyers = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(kulcs.iv) }, jelszoKulcs, b64(kulcs.titkos));
+    } catch (e) { throw new Error("rossz-jelszo"); }
+    const rsa = await crypto.subtle.importKey("pkcs8", titkosNyers, { name: "RSA-OAEP", hash: "SHA-256" }, false, ["decrypt"]);
+    const aesNyers = await crypto.subtle.decrypt({ name: "RSA-OAEP" }, rsa, b64(csomag.kulcs));
+    const aes = await crypto.subtle.importKey("raw", aesNyers, "AES-GCM", false, ["decrypt"]);
+    const nyers = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(csomag.iv) }, aes, b64(csomag.adat));
+    return JSON.parse(new TextDecoder().decode(nyers));
+  }
+
+  async function belep(fh, jelszo, marad) {
+    $("belepes-hiba").textContent = ""; $("belepes-gomb").disabled = true; $("belepes-gomb").textContent = "Belépés…";
+    try {
+      adat = await visszafejt(fh, jelszo);
+      try { if (marad) localStorage.setItem(TAROLO, JSON.stringify([fh, jelszo])); } catch (e) {}
+      $("belepes").style.display = "none"; $("tartalom").style.display = "block";
+      megjelenit();
+    } catch (e) {
+      $("belepes-hiba").textContent = e.message === "rossz-jelszo" ? "Hibás felhasználónév vagy jelszó."
+        : e.message === "nincs-adat" ? "Még nincs adat: a figyelő első futása után lesz itt tartalom."
+        : "Nem sikerült betölteni az adatokat (" + e.message + ").";
+      try { if (e.message === "rossz-jelszo") localStorage.removeItem(TAROLO); } catch (e2) {}
+    } finally { $("belepes-gomb").disabled = false; $("belepes-gomb").textContent = "Bejelentkezés"; }
+  }
+
+  $("belepes-urlap").onsubmit = (ev) => {
+    ev.preventDefault();
+    belep($("felhasznalonev").value.trim(), $("jelszo").value, $("maradjak").checked);
+  };
+  $("kilepes").onclick = () => { try { localStorage.removeItem(TAROLO); } catch (e) {} location.reload(); };
+  try { const m = JSON.parse(localStorage.getItem(TAROLO) || "null"); if (m) belep(m[0], m[1], true); } catch (e) {}
+
+  // ── Megjelenítés ──
+  const ma = new Date(); ma.setHours(0, 0, 0, 0);
+  const napig = (iso) => iso ? Math.round((new Date(iso + "T00:00:00") - ma) / 864e5) : null;
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const profilNev = (k) => (adat.profilok[k] || k).replace(/^\S+\s/, "");
+
+  function megjelenit() {
+    const f = new Date(adat.frissitve);
+    $("frissitve").textContent = `Frissítve: ${f.toLocaleString("hu-HU", { dateStyle: "medium", timeStyle: "short" })} · ${adat.forrasok} forrás figyelve`;
+    const aktiv = adat.tetelek.filter((t) => !t.lejart);
+    const harminc = aktiv.filter((t) => { const n = napig(t.hatarido_iso); return n !== null && n <= 30; });
+    $("statok").innerHTML = [
+      ["", aktiv.length, "aktív lehetőség"],
+      ["lila", aktiv.filter((t) => t.profilok.includes("eszkoz")).length, "eszközbeszerzés"],
+      ["zold", aktiv.filter((t) => t.onresz === 0).length, "önrész nélkül"],
+      ["piros", harminc.length, "30 napon belül lejár"],
+    ].map(([o, sz, c]) => `<div class="stat ${o}"><b>${sz}</b><span>${c}</span></div>`).join("");
+    idovonal(aktiv);
+    profilChipek();
+    lista();
+  }
+
+  function idovonal(aktiv) {
+    const hetek = Array.from({ length: 12 }, (_, i) => ({ db: 0, zold: 0, kezd: new Date(ma.getTime() + i * 7 * 864e5) }));
+    aktiv.forEach((t) => {
+      const n = napig(t.hatarido_iso);
+      if (n === null || n < 0 || n >= 84) return;
+      const h = hetek[Math.floor(n / 7)]; h.db++; if (t.onresz === 0) h.zold++;
+    });
+    const max = Math.max(1, ...hetek.map((h) => h.db));
+    const bal = 30, alj = 150, mag0 = 125, w = (720 - bal - 10) / 12 - 8;
+    let svg = "";
+    for (let i = 0; i <= max; i += Math.max(1, Math.ceil(max / 4))) {
+      const y = alj - (i / max) * mag0;
+      svg += `<line x1="${bal}" x2="715" y1="${y}" y2="${y}"></line><text x="${bal - 6}" y="${y + 4}" text-anchor="end">${i}</text>`;
+    }
+    hetek.forEach((h, i) => {
+      const x = bal + 4 + i * (w + 8), mag = (h.db / max) * mag0, zmag = (h.zold / max) * mag0;
+      if (h.db) svg += `<rect class="oszlop" x="${x}" y="${alj - mag}" width="${w}" height="${mag}" rx="3"><title>${h.db} határidő ezen a héten</title></rect>`;
+      if (h.zold) svg += `<rect class="oszlop zold" x="${x}" y="${alj - zmag}" width="${w}" height="${zmag}" rx="3"><title>ebből ${h.zold} önrész nélkül</title></rect>`;
+      svg += `<text x="${x + w / 2}" y="168" text-anchor="middle">${h.kezd.toLocaleDateString("hu-HU", { month: "numeric", day: "numeric" })}</text>`;
+    });
+    $("idovonal").innerHTML = svg;
+  }
+
+  function profilChipek() {
+    const db = {};
+    adat.tetelek.filter((t) => !t.lejart).forEach((t) => t.profilok.forEach((p) => (db[p] = (db[p] || 0) + 1)));
+    $("profil-szurok").innerHTML = [["", "Mind"], ...Object.keys(adat.profilok).filter((k) => db[k]).map((k) => [k, `${adat.profilok[k]} (${db[k]})`])]
+      .map(([k, n]) => `<button type="button" class="chip ${k === profilSzuro ? "aktiv" : ""}" data-p="${k}">${esc(n)}</button>`).join("");
+    $("profil-szurok").querySelectorAll("button").forEach((b) => (b.onclick = () => { profilSzuro = b.dataset.p; profilChipek(); lista(); }));
+  }
+
+  function lista() {
+    const q = $("kereses").value.trim().toLowerCase(), onr = $("onresz-szuro").value, rend = $("rendezes").value;
+    let t = adat.tetelek.filter((x) => ($("lejartak").checked || !x.lejart)
+      && (!profilSzuro || x.profilok.includes(profilSzuro))
+      && (onr === "" || x.onresz <= Number(onr))
+      && (!q || (x.cim + " " + Object.values(x.osszefoglalo || {}).join(" ")).toLowerCase().includes(q)));
+    const hat = (x) => x.hatarido_iso || "9999";
+    t.sort(rend === "uj" ? (a, b) => b.elso.localeCompare(a.elso)
+      : rend === "onresz" ? (a, b) => a.onresz - b.onresz || hat(a).localeCompare(hat(b))
+      : (a, b) => hat(a).localeCompare(hat(b)) || a.onresz - b.onresz);
+    $("lista").innerHTML = t.length ? t.map(kartya).join("") : `<div class="ures">Nincs a szűrésnek megfelelő pályázat.</div>`;
+  }
+
+  function kartya(t) {
+    const n = napig(t.hatarido_iso);
+    const hat = t.hatarido ? `<span class="${n !== null && n <= 14 ? "surgos" : "hat"}">⏰ ${esc(t.hatarido)}${n !== null && n >= 0 ? ` · ${n} nap` : ""}</span>` : "";
+    const cimkek = [`<span class="o${t.onresz}">${esc(t.onresz_sor)}</span>`, hat,
+      ...t.profilok.map((p) => `<span class="${p === "eszkoz" ? "eszkoz" : ""}">${esc(profilNev(p))}</span>`)].join("");
+    const ossz = Object.entries(t.osszefoglalo || {});
+    return `<article class="${t.lejart ? "lejart" : ""}">
+      <h3><a href="${esc(t.link)}" target="_blank" rel="noopener">${esc(t.cim)}</a></h3>
+      <div class="cimkek">${cimkek}</div>
+      ${ossz.length ? `<dl>${ossz.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
+      <div class="forras">${esc(t.forras)} · először látva: ${esc(t.elso)}</div>
+    </article>`;
+  }
+
+  // ── Telepítés telefonra ──
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  const onalloan = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  let telepitesKeres = null;
+  addEventListener("beforeinstallprompt", (ev) => {
+    ev.preventDefault(); telepitesKeres = ev; $("telepit-gomb").hidden = false;
+    $("telepites-tipp").innerHTML = '<button type="button" class="masodlagos" id="telepit-gomb2">📱 Telepítés a telefonra</button>';
+    $("telepit-gomb2").onclick = telepit;
+  });
+  async function telepit() {
+    if (!telepitesKeres) return;
+    telepitesKeres.prompt(); await telepitesKeres.userChoice; telepitesKeres = null;
+    $("telepit-gomb").hidden = true; $("telepites-tipp").textContent = "";
+  }
+  $("telepit-gomb").onclick = telepit;
+  if (!onalloan && /iphone|ipad|ipod/i.test(navigator.userAgent))
+    $("telepites-tipp").textContent = "Telefonra: Safariban a Megosztás gomb, majd „Főképernyőhöz adás”.";
+
+  ["kereses", "onresz-szuro", "rendezes", "lejartak"].forEach((id) => $(id).addEventListener("input", () => adat && lista()));
+})();
+</script>
+</body>
+</html>
