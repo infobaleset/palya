@@ -126,13 +126,14 @@ KIZARO_SZAVAK = ["eredmeny", "nyertes", "dontes", "lezarult", "kiertekel", "hirl
                  "modosult", "nyilvantartasba", "archiv", "elszamolas", "palyazatkezelo", "tanfolyam",
                  "elominosit", "kedvezmeny", "tamogataspont", "kinevez", "bucsuz", "emlekez", "szemelyi valtozas",
                  "uj ablakban", "fesztivaldij", "fesztivalszerepl", "tamogatott projekt", "vezerigazgato",
-                 "allasajanlat", "munkatars"]
+                 "allasajanlat", "munkatars", "hogyan ", "mire keszuljon", "melyik illik", "mit nezzen",
+                 "kozbeszerzesi ajanlat", "diplomadij", "nyari egyetem", "brandcontent", "ertekesites", "garazs"]
 # Nem nekünk szóló felhívások
 NEM_RELEVANS = ["hataron tul", "kulhoni", "karpatalja", "erdely", "felvidek", "vajdasag", "csango", "egyhaz",
                 "nemzetisegi", "magyar falu", "falusi", "kistelepules", "allatved", "vallasturiszt", "mezogazdas",
                 "agrar", "erdeszet", "halasz", "szabolcs", "frekvencia", "mhz", "hatartalanul", "zrinyi ilona",
                 "vinum", "uzemeltetes", "berbead", "berleti", "ingatlan ertekesit", "elado ingatlan",
-                "versenytargyal"]
+                "versenytargyal", "diaszpora", "nemzetisegi"]
 
 HONAPOK = {"januar": 1, "februar": 2, "marcius": 3, "aprilis": 4, "majus": 5, "junius": 6, "julius": 7,
            "augusztus": 8, "szeptember": 9, "oktober": 10, "november": 11, "december": 12}
@@ -255,6 +256,10 @@ def profilok(elem, forras):
     szoveg = norm(elem["cim"] + " " + elem["leiras"])
     if any(tartalmaz(szoveg, s) for s in KIZARO_SZAVAK + NEM_RELEVANS):
         return []
+    if any(tartalmaz(norm(elem["link"]), s.replace(" ", "-")) for s in NEM_RELEVANS):
+        return []
+    if len(elem["cim"].split()) < 4:
+        return []  # „Aktuális pályázatok”, „Pályázati felhívások” és hasonló gyűjtőoldalak
     ev = datetime.now().year
     evek = [int(e) for e in re.findall(r"(?<!\d)(20\d\d)(?!\d)", szoveg + " " + elem["link"])]
     if evek and max(evek) < ev:
@@ -332,9 +337,9 @@ def hatarido(szoveg):
 
 CIMKEK = [
     ("Cél", r"a (?:palyazat|felhivas|program|tamogatas) (?:celja|targya)|palyazat celja|a program celja|cel\b"),
-    ("Kik pályázhatnak", r"kik palyazhatnak|jogosultak|tamogatast igenyelhet|palyazhat\w*|kedvezmenyezett\w*|pályázók köre"),
+    ("Kik pályázhatnak", r"kik palyazhatnak|palyazok kore|palyazhatok kore|jogosultak|tamogatast igenyelhet|kedvezmenyezett\w*"),
     ("Támogatás", r"tamogatas (?:merteke|osszege|mennyisege)|rendelkezesre allo (?:keret|forras)|keretosszeg|"
-                  r"igenyelheto tamogatas|egy projekt|maximalis tamogatas"),
+                  r"igenyelheto tamogatas|maximalis tamogatas"),
     ("Mire fordítható", r"tamogathato tevekenyseg\w*|mire fordithato|elszamolhato koltseg\w*|megvalosithato"),
 ]
 
@@ -344,16 +349,18 @@ def osszefoglalo(szoveg, meta="", leiras=""):
     n = norm(szoveg)
     eredmeny = {}
     for cimke, minta in CIMKEK:
-        for m in re.finditer(minta, n):
+        for m in re.finditer("(?:" + minta + r")(?![a-z])", n):
             darab = szoveg[m.end(): m.end() + 420]
             # a következő címkénél vége
-            vege = [x.start() for _, mm in CIMKEK for x in [re.search(mm, norm(darab))] if x and x.start() > 0]
+            vege = [x.start() for c2, mm in CIMKEK if c2 != cimke for x in [re.search(mm, norm(darab))] if x and x.start() > 0]
             if vege:
                 darab = darab[:min(vege)]
-            darab = " ".join(darab.lstrip(" :–-.\n").split())
+            darab = " ".join(darab.lstrip(" :–-.\n?,;!").split())
+            if not darab[:1].isalpha() and not darab[:1].isdigit():
+                continue
             mondat = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÖŐÚÜŰ])", darab)
             kiv = " ".join(mondat[:2])[:260].strip()
-            if len(kiv) >= 30:
+            if len(kiv) >= 20:
                 eredmeny[cimke] = kiv
                 break
     if not eredmeny:
