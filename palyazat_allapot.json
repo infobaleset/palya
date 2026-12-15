@@ -2,6 +2,7 @@
  "latott": [
   "18ab6b1d8008639b",
   "1fbc413656624a2c",
+  "2347f0b3081f268f",
   "235d9523b009138c",
   "2f09de5b1223f6e0",
   "312c9ff7e862c3e2",
@@ -17,6 +18,7 @@
   "c65d3813ddfb8dbc",
   "cceeba201466d920",
   "d0f93127cdfd74f8",
+  "d366b5576d93b592",
   "d68667fc38ce5bdf",
   "d8175e4c9793acf7",
   "d97d9c6c691c4318",
@@ -24,7 +26,8 @@
   "db6a7353295b6dd3",
   "e0ac440c6a7877c5",
   "e2ae99366cd2962b",
-  "fb30c41548a60adb"
+  "fb30c41548a60adb",
+  "fd41146fe0ccfa26"
  ],
  "tetelek": {
   "51002221177a7f4a": {
@@ -459,10 +462,63 @@
    },
    "elso": "2026-12-14",
    "cim_azon": "861b2da06241f186"
+  },
+  "fd41146fe0ccfa26": {
+   "cim": "A Hangfoglaló Könnyűzene Támogató Program Kollégium nyílt Klubtámogató Alprogram pályázati felhívása 2026. 12. 17. (3 nap)",
+   "link": "https://pafi.hu/p/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-klubtamogato-alprogram-palyazati-felhivasa",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 0,
+   "onresz_sor": "🟢 önrész nélkül",
+   "hatarido": "2026.12.17.",
+   "hatarido_iso": "2026-12-17",
+   "osszefoglalo": {
+    "Cél": "A pályázat célja, hogy a fővárosi és vidéki könnyűzenei koncerthelyszínek rendszeres élőzenei programokat valósítsanak meg. A támogatás célja, hogy a helyszínek az év nagyobb részében működjenek, és művészi értékkel bíró koncerteket szervezzenek.",
+    "Támogatás": "100.000.000 Ft (fővárosi), 345.000.000 Ft (vidéki) Igényelhető támogatás: koncertenként legfeljebb 350.000 Ft, összesen maximum 3.500.000 Ft (fővárosi) vagy 5.600.000 Ft (vidéki) pályázatonként Támogatási intenzitás: legfeljebb 100% Határidők Beadási határidő:"
+   },
+   "elso": "2026-12-15",
+   "cim_azon": "92aac5478742b82f"
+  },
+  "2347f0b3081f268f": {
+   "cim": "Itt a felhívás, ők pályázhatnak a Sajtóalap pénzeire - Privátbankár.hu",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0x2aEdzYjczWlVQYmxNQzhQNEE5ajBfaFZ3dTdsN2VENmxaUmRTYTBOdWczajlJUWRzalFUeXJUdEVlRVRhaUdkS01VdVZXZ1N3SGVxTFJnbHUxR1o5czk2b1FXejJLOEx5aHk1eEg3azlmdGlhRjBfZVRERFdaenNtcjJrZUk2S2luR1podzVnNVNkTkdwWA?oc=5",
+   "forras": "Google Hírek: pályázati felhívás",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Itt a felhívás, ők pályázhatnak a Sajtóalap pénzeire"
+   },
+   "elso": "2026-12-15",
+   "cim_azon": "762f06ff1557a7f9"
+  },
+  "d366b5576d93b592": {
+   "cim": "Kiderült, kik indulhatnak a Sajtóalap első 600 millió forintjáért - Mfor.hu",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHd3XzFCQzFMSjdnU1RBc1NOU3hWYnk0ZTFjQ3YzZGhUM1lTYlpja1NKbFRSWUdqWUZHVGxCS0JoNUIycVl0MmhjVFFnLWJySjJyTjBYRFJ5aUNJQ3YtbHJreTB1ODBvN24yUTFFbGR2VTNiZndXbmUxZDVBRzNmdEE2TWswNVNKRERLTVBQeXBxNXFiZDdqNXJsYkdsanBtMVE?oc=5",
+   "forras": "Google Hírek: uniós pályázat",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Kiderült, kik indulhatnak a Sajtóalap első 600 millió forintjáért"
+   },
+   "elso": "2026-12-15",
+   "cim_azon": "cd3fd416e9a05420"
   }
  },
  "hibak": {
-  "NFSZ": 1,
-  "Csepel.hu": 1
+  "NFSZ": 2,
+  "Csepel.hu": 2,
+  "Napitender": 1
  }
 }
