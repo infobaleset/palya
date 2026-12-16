@@ -2,31 +2,46 @@
  "latott": [
   "18ab6b1d8008639b",
   "1fbc413656624a2c",
+  "20db5d5b0ea33224",
   "2347f0b3081f268f",
   "235d9523b009138c",
   "2f09de5b1223f6e0",
+  "30f3a373f4110a16",
   "312c9ff7e862c3e2",
+  "33cd51d188f82831",
   "40eb0a7a701ee5ae",
+  "480f4dc4f456bb98",
   "51002221177a7f4a",
+  "5283e0220eae4d54",
+  "5bf028d37f38127b",
   "6c66d89ca1fcf164",
   "6e18efda931ebc34",
+  "7318357dd5788f92",
+  "7567a9a7277d8ff6",
   "8daef1a876313ac0",
   "918948b66fd445f4",
   "a9db484f1fc80806",
   "b1bf349b0388ef51",
   "c46ca96eb53f5b74",
   "c65d3813ddfb8dbc",
+  "c951bb1ad61c2b2e",
+  "c9a6559575ffdbd7",
   "cceeba201466d920",
   "d0f93127cdfd74f8",
   "d366b5576d93b592",
+  "d3fd87a716b9030f",
   "d68667fc38ce5bdf",
+  "d6b72adab156916c",
   "d8175e4c9793acf7",
   "d97d9c6c691c4318",
   "d9ee02def906e887",
   "db6a7353295b6dd3",
   "e0ac440c6a7877c5",
   "e2ae99366cd2962b",
+  "e60f8f0883f41dc9",
+  "ea95b0d39e500565",
   "fb30c41548a60adb",
+  "fb75a510d5555fca",
   "fd41146fe0ccfa26"
  ],
  "tetelek": {
@@ -514,11 +529,286 @@
    },
    "elso": "2026-12-15",
    "cim_azon": "cd3fd416e9a05420"
+  },
+  "5bf028d37f38127b": {
+   "cim": "EU pályázat egyetemi hallgatóknak – 1 millió forintos fődíj uniós témájú tanulmányért",
+   "link": "https://palyazatok.org/eu-palyazat-egyetemi-hallgatoknak-1-millio-forintos-fodij-unios-temaju-tanulmanyert/",
+   "forras": "Palyazatok.org",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "2027.03.01.",
+   "hatarido_iso": "2027-03-01",
+   "osszefoglalo": {
+    "Kik pályázhatnak": "Pályázatot nyújthatnak be a magyarországi felsőoktatási intézmények alap-, mester- vagy osztatlan képzésében részt vevő hallgatók, valamint a Magyarországgal szomszédos államok magyar nyelven is oktató felsőoktatási intézményeinek hallgatói. További feltételek",
+    "Támogatás": "2027-re Az Ön adatainak védelme fontos a számunkra Mi és a partnereink információkat – például sütiket – tárolunk egy eszközön vagy hozzáférünk az eszközön tárolt információkhoz, és személyes adatokat – például egyedi azonosítókat és az eszköz által küldött al"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "8e0a4f28ec94d9ba"
+  },
+  "30f3a373f4110a16": {
+   "cim": "A Hangfoglaló Könnyűzene Támogató Program Kollégium nyílt nemzetközi szakmai együttműködéseinek támogatása pályázati felhívása 2026. 12. 17. (2 nap)",
+   "link": "https://pafi.hu/p/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-nemzetkozi-szakmai-egyuttmukodeseinek-tamogatasa-palyazati-felhivasa",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 0,
+   "onresz_sor": "🟢 önrész nélkül",
+   "hatarido": "2026.12.17.",
+   "hatarido_iso": "2026-12-17",
+   "osszefoglalo": {
+    "Cél": "A pályázat célja a magyar élőzene nemzetközi érvényesülésének elősegítése. Támogatást nyújt könnyű-, jazz és világzenei műfajba tartozó együttesek és előadóművészek külföldi fellépéseihez, nemzetközi PR-kampányaihoz és szakmai együttműködéseihez.",
+    "Kik pályázhatnak": "akik a 779103 altémában 2023. évben hozott támogatási döntés alapján még nem nyújtottak be teljeskörű szakmai beszámolót és pénzügyi elszámolást. Támogatás",
+    "Támogatás": "78.000.000 Ft Igényelhető támogatás: maximum 4.000.000 Ft Támogatási intenzitás: legfeljebb 100% Határidők Beadási határidő: 2026. december 17. éjfél Mit kell benyújtani? Hangfoglaló Program nemzetközi fellépésekhez kapcsolódó betétlap Turné vagy koncert megva"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "97601c27f300169b"
+  },
+  "fb75a510d5555fca": {
+   "cim": "EU–Törökország kulturális partnerségek támogatása - Ortaklaşa 2026. 12. 18. (3 nap)",
+   "link": "https://pafi.hu/p/eu-torokorszag-kulturalis-partnersegek-tamogatasa-ortaklasa",
+   "forras": "PAFI",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "2026.12.18.",
+   "hatarido_iso": "2026-12-18",
+   "osszefoglalo": {
+    "Cél": "Az Ortaklaşa pályázat célja, hogy támogassa a kulturális és művészeti partnerségeket az Európai Unió és Törökország között. A program keretében olyan projektek valósulhatnak meg, amelyek négy intézmény együttműködésére épülnek.",
+    "Támogatás": "890 ezer euró. Határidők Beadási határidő: 2026-12-18 16:00 (UTC+2) Mit kell benyújtani?"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "4987a540a078cace"
+  },
+  "7318357dd5788f92": {
+   "cim": "HORIZON-CL5-2027-01-D1-10 – Horizont Európa pályázati téma (EU Funding & Tenders Portal)",
+   "link": "https://pafi.hu/p/horizon-cl5-2027-01-d1-10-horizont-europa-palyazati-tema-eu-funding-tenders-portal",
+   "forras": "PAFI",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Cél": "A forrásszöveg csak a portál általános leírását tartalmazza: az EU Funding & Tenders Portal az Európai Bizottság által kezelt támogatási programok és közbeszerzések egyetlen belépési pontja pályázók, szerződő felek és szakértők számára. A konkrét téma (HORIZON",
+    "Támogatás": "mértékéről és az önrészről a forrásban nincs adat. Benyújtás módja Az EU-s pályázatok benyújtása az EU Funding & Tenders Portalon keresztül történik."
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "6aea4081cea6e752"
+  },
+  "33cd51d188f82831": {
+   "cim": "HORIZON-CL5-2027-01-D1-08 – Horizont Európa pályázati téma (Klíma, energia és mobilitás klaszter)",
+   "link": "https://pafi.hu/p/horizon-cl5-2027-01-d1-08-horizont-europa-palyazati-tema-klima-energia-es-mobilitas-klaszter",
+   "forras": "PAFI",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Cél": "A téma jelölése (HORIZON-CL5-2027-01-D1-08) alapján a Horizont Európa program 5. klaszteréhez (Klíma, energia és mobilitás) tartozó, 2027-es munkaprogramú felhívásról van szó. Ki pályázhat?",
+    "Támogatás": "mértékéről és az önrészről a forrásszöveg nem közöl adatot. Benyújtás módja A pályázatok benyújtása az EU Funding & Tenders Portal felületén keresztül történik, a téma részletes oldalán. ← Összes pályázat 🍪 Sütik (cookie-k) használata Az oldal működéséhez szük"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "7e9902e9c4ae2e08"
+  },
+  "20db5d5b0ea33224": {
+   "cim": "HORIZON-CL5-2027-01-D1-11 – Horizont Európa pályázati téma (Klíma, energia és mobilitás klaszter)",
+   "link": "https://pafi.hu/p/horizon-cl5-2027-01-d1-11-horizont-europa-palyazati-tema-klima-energia-es-mobilitas-klaszter",
+   "forras": "PAFI",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "A pályázat az Európai Bizottság Horizont Európa programjának Klíma, energia és mobilitás (CL5) klaszteréhez tartozó, 2027-es munkaprogramú téma. A"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "434e6fc50aa2071f"
+  },
+  "7567a9a7277d8ff6": {
+   "cim": "HORIZON-CL4-2027-04-HUMAN-07 – Horizont Európa, 4. klaszter (Digitális, ipar és űr) – 2027. évi kutatási felhívás",
+   "link": "https://pafi.hu/p/horizon-cl4-2027-04-human-07-horizont-europa-4-klaszter-digitalis-ipar-es-ur-2027-evi-kutatasi-felhivas",
+   "forras": "PAFI",
+   "profilok": [
+    "allami",
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Cél": "A pályázat az Európai Bizottság Horizont Európa keretprogramjának 4. klaszteréhez (Digitális, ipar és űr) tartozó, 2027. évi kutatási és innovációs téma (azonosító: HORIZON-CL4-2027-04-HUMAN-07). A téma pontos tartalma a megadott forrásszövegből nem állapíthat",
+    "Támogatás": "az igényelhető támogatás, a határidők és a benyújtandó dokumentumok nem szerepelnek ebben az összefoglalóban. Ezeket a részleteket a portálon, a téma adatlapján, illetve a hozzá tartozó munkaprogramban érdemes ellenőrizni a pályázat előtt. ← Összes pályázat 🍪"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "80700e254cf3335f"
+  },
+  "d6b72adab156916c": {
+   "cim": "A Hangfoglaló Könnyűzene Támogató Program Kollégium nyílt pályázati felhívása (779144/221)",
+   "link": "https://pafi.hu/p/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-palyazati-felhivasa-779144221",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 0,
+   "onresz_sor": "🟢 önrész nélkül",
+   "hatarido": "2027.01.21.",
+   "hatarido_iso": "2027-01-21",
+   "osszefoglalo": {
+    "Cél": "A program az induló és kezdő zenekarok, előadók első lépéseit támogatja, akiknek produkciói színvonala alapján feltételezhető, hogy gazdagítják a magyar könnyűzenei kultúrát. A Hangfoglaló Program további alprogramjaival együtt komplex támogatási rendszerben s",
+    "Támogatás": "75 000 000 Ft Igényelhető támogatás: egységesen 5 000 000 Ft a teljes program megvalósítására Forma: vissza nem térítendő támogatás, támogatási előleg (Ávr. 87. §) formájában folyósítva Támogatási intenzitás: legfeljebb 100% (EUMSZ 107. cikk (1) hatálya alá ne"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "6c6de42a7e109bdf"
+  },
+  "480f4dc4f456bb98": {
+   "cim": "A Vizuális Művészetek Kollégiuma fotóművészet szakterület nyílt pályázati felhívása (fotóművészeti sajtótermékek támogatása)",
+   "link": "https://pafi.hu/p/a-vizualis-muveszetek-kollegiuma-fotomuveszet-szakterulet-nyilt-palyazati-felhivasa-fotomuveszeti-sajtotermekek-tamogatasa",
+   "forras": "PAFI",
+   "profilok": [
+    "media",
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "2027.01.14.",
+   "hatarido_iso": "2027-01-14",
+   "osszefoglalo": {
+    "Cél": "A Kollégium nagy hagyománnyal rendelkező vagy újabb, innovatív, jelentős tudományos ismeretterjesztő, kulturális, társadalmi és művészeti értékkel bíró, országos vagy fontos regionális szereppel rendelkező, magyarországi vagy határon túli kiadású, fotóművészet",
+    "Mire fordítható": "szerzői (írói, illusztrátori, fotó), fordítói, lektori és szerkesztői tiszteletdíj/jogdíj (a személyi jellegű kifizetés járulékaira is); nyomtatott lapnál: nyomdai előkészítés (szövegbevitel, szkennelés, tördelés, képfeldolgozás, korrektúra), nyomdaköltség, on"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "6b971f4f86761f15"
+  },
+  "ea95b0d39e500565": {
+   "cim": "A Vizuális Művészetek Kollégiuma képzőművészet szakterület nyílt pályázati felhívása (sajtótermékek támogatása, 2027. I. félév)",
+   "link": "https://pafi.hu/p/a-vizualis-muveszetek-kollegiuma-kepzomuveszet-szakterulet-nyilt-palyazati-felhivasa-sajtotermekek-tamogatasa-2027-i-felev",
+   "forras": "PAFI",
+   "profilok": [
+    "media",
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "2027.01.14.",
+   "hatarido_iso": "2027-01-14",
+   "osszefoglalo": {
+    "Cél": "A Kollégium nagy hagyománnyal rendelkező vagy újabb, innovatív, jelentős tudományos ismeretterjesztő, kulturális, társadalmi és művészeti értékkel bíró, országos vagy fontos regionális szereppel rendelkező, magyarországi vagy határon túli kiadású, képzőművésze",
+    "Támogatás": "nyomtatott sajtótermékekre 10 000 000 Ft, internetes sajtótermékekre 4 000 000 Ft. Saját forrás megléte nem kötelező.",
+    "Mire fordítható": "szerzői, fordítói, lektorálási és szerkesztői tiszteletdíj/jogdíj (személyi vagy dologi jelleggel; személyi kifizetésnél a járulékokra is), nyomtatott lapnál: szövegbevitel, képbevitel, szkennelés, kiadványszerkesztés, tördelés, képfeldolgozás, korrektúra, nyo"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "062d02cda2830194"
+  },
+  "5283e0220eae4d54": {
+   "cim": "A Vizuális Művészetek Kollégiuma filmművészet szakterület nyílt pályázati felhívása (sajtótermékek támogatása)",
+   "link": "https://pafi.hu/p/a-vizualis-muveszetek-kollegiuma-filmmuveszet-szakterulet-nyilt-palyazati-felhivasa-sajtotermekek-tamogatasa",
+   "forras": "PAFI",
+   "profilok": [
+    "media",
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "2027.01.14.",
+   "hatarido_iso": "2027-01-14",
+   "osszefoglalo": {
+    "Cél": "A Kollégium nagy hagyományú vagy újabb, innovatív, jelentős filmművészeti tematikájú, országos vagy fontos regionális szereppel rendelkező, magyar nyelvű sajtótermékek megjelentetését támogatja. Két témakörben lehet pályázni: 507101/512 – kulturális szempontbó",
+    "Kik pályázhatnak": "akiknek a 102101 (illetve 102201) altémában 2023-ban vagy korábban hozott támogatási döntésük alapján még nincs benyújtott, teljeskörű szakmai beszámolójuk és pénzügyi elszámolásuk. Pénzügyi lebonyolítót kizárólag a határon túli, magyarországi számlaszámmal ne",
+    "Támogatás": "nyomtatott sajtótermékekre 20 000 000 Ft, internetes sajtótermékekre 30 000 000 Ft. Igényelhető támogatás: az összköltség legfeljebb 80%-a.",
+    "Mire fordítható": "szerzői, fordítói, lektori és szerkesztői tiszteletdíj/jogdíj (dologi vagy személyi jellegű); nyomtatott lapnál: szövegbevitel, képbevitel, szkennelés, kiadványszerkesztés, tördelés, képfeldolgozás, korrektúra, nyomdaköltség, online archiválás költsége; online"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "3841bca9aae2000f"
+  },
+  "e60f8f0883f41dc9": {
+   "cim": "Az Előadó-művészetek Kollégiuma zeneművészet szakterület nyílt pályázati felhívása (502114/515)",
+   "link": "https://pafi.hu/p/az-eloado-muveszetek-kollegiuma-zenemuveszet-szakterulet-nyilt-palyazati-felhivasa-502114515",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 0,
+   "onresz_sor": "🟢 önrész nélkül",
+   "hatarido": "2027.01.14.",
+   "hatarido_iso": "2027-01-14",
+   "osszefoglalo": {
+    "Cél": "A pályázat célja a nemzetközi zeneművészeti szervezetekben való jelenlét támogatása, a 2027. évre fizetendő tagdíjhoz való hozzájárulás. A megvalósítás időtartama: 2027. január 1. – 2027. december 31.",
+    "Támogatás": "2 485 443 Ft Igényelhető támogatás: maximum 300 000 Ft Támogatási intenzitás: legfeljebb 100% (az uniós állami támogatási szabályok hatálya alá nem tartozó támogatás esetén), kulturális célú állami támogatásnál a 6/2024. (II. 8.) NKTK főigazgatói utasítás szer"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "7eb468d1372e7644"
+  },
+  "c9a6559575ffdbd7": {
+   "cim": "Az Előadó-Művészetek Kollégiuma könnyűzene szakterület nyílt pályázati felhívása (502108/514)",
+   "link": "https://pafi.hu/p/az-eloado-muveszetek-kollegiuma-konnyuzene-szakterulet-nyilt-palyazati-felhivasa-502108514",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "2027.01.11.",
+   "hatarido_iso": "2027-01-11",
+   "osszefoglalo": {
+    "Cél": "Könnyűzenei és jazz érdekvédelmi és szakmai szervezetek által szervezett országos vagy regionális jelentőségű szakmai rendezvények, konferenciák, versenyek, díjátadók és szakmai programok megvalósítása. A megvalósítás időtartama: 2027. január 1. – 2027. decemb",
+    "Támogatás": "Ki pályázhat? Szakmai, érdekképviseleti szervezetek, oktatási intézmények, civil szervezetek, szövetségek, amelyek regionális vagy országos hatókörűek, és tevékenységüket könnyűzenei és jazz területen fejtik ki."
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "2fe06fbd272a2091"
+  },
+  "c951bb1ad61c2b2e": {
+   "cim": "Félmillió eurós támogatás igényelhető öntözőrendszerek kiépítésére - .: mediatica.ro :.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTE1zc1BIalNWYmhmZDF6UDB3dUluT3ZIcDN2T09qMGdEN1U0T1FrMlp3UjlPZ3F6MjdJRnAzMk5VY1dCVDZMSWs3TmR5NFZ3Y1VnYnBETHhyQjkwMHpYdmJ6SXpjc2NWM01IVE5hUXpYQWMyVHVCemRpLU9hYnpDN0p1TEY3dnVpd0pweWNQZTRORTdTVlNac2VGVmswQ2xZNzdtSUdCWWJiOXV1?oc=5",
+   "forras": "Google Hírek: vissza nem térítendő támogatás",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Félmillió eurós támogatás igényelhető öntözőrendszerek kiépítésére .: mediatica.ro"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "97a6cada050f2872"
+  },
+  "d3fd87a716b9030f": {
+   "cim": "Elindult a diplomaPRAX program - BME Építészmérnöki Kar",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xOENVOUVycWZfQVhURURtMkY0aG94djRqLWNySTFVTjF6MllrRlMwOWFnNWRRY1lIX2pCWk5VSmdUaTBQaFZ0d0ktcUhLLWdtSk5GNzFxSWpzc2F4ZGpCQUNTTUhvcThYRkdsZEttYmg4dw?oc=5",
+   "forras": "Google Hírek: Erasmus+ pályázat",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Elindult a diplomaPRAX program BME Építészmérnöki"
+   },
+   "elso": "2026-12-16",
+   "cim_azon": "bf7ae8b76fed0e21"
   }
  },
  "hibak": {
-  "NFSZ": 2,
-  "Csepel.hu": 2,
-  "Napitender": 1
+  "NFSZ": 3,
+  "Google Hírek: technológiai fejlesztés pályázat": 1,
+  "Google Hírek: pályázat mikrovállalkozás": 1
  }
 }
