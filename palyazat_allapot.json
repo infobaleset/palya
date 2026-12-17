@@ -1,6 +1,7 @@
 {
  "latott": [
   "18ab6b1d8008639b",
+  "1c7d55bdac0d822d",
   "1fbc413656624a2c",
   "20db5d5b0ea33224",
   "2347f0b3081f268f",
@@ -13,6 +14,7 @@
   "480f4dc4f456bb98",
   "51002221177a7f4a",
   "5283e0220eae4d54",
+  "52f0a960b968742a",
   "5bf028d37f38127b",
   "6c66d89ca1fcf164",
   "6e18efda931ebc34",
@@ -20,8 +22,11 @@
   "7567a9a7277d8ff6",
   "8daef1a876313ac0",
   "918948b66fd445f4",
+  "9ae100c41370e9b9",
   "a9db484f1fc80806",
   "b1bf349b0388ef51",
+  "c11e0024db4223fd",
+  "c2c8e5f5ae4b5780",
   "c46ca96eb53f5b74",
   "c65d3813ddfb8dbc",
   "c951bb1ad61c2b2e",
@@ -804,11 +809,95 @@
    },
    "elso": "2026-12-16",
    "cim_azon": "bf7ae8b76fed0e21"
+  },
+  "52f0a960b968742a": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány - Infostart",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2gteDhKYTVxNGtTdzhjVGZ4cXdsRk01NnRQbW42d3NvNzZsWnZEaDdvU0lyeXhSYTBMb1NUM1ZsSWJFRmVLM2RfUTJNejVmSnRyREJ1eU9PaXE0WEwzWUlWVlhBU3pBOGFiMjh3dDAtTUd5MF9hT0J1a05SZ3NFMC14QkE2V2lJQ3lz?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány"
+   },
+   "elso": "2026-12-17",
+   "cim_azon": "963948d926d95ba2"
+  },
+  "c11e0024db4223fd": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány december 21-én - https://www.globalhir.hu/",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkZabjNpVXFIZ29CeTY1d2E1VDhfSVJ0QU9mczZZaFVyZDhUbi01UUZfaE8wRkk0R21WWTFVZmZWQmo3NklQN2h5SVhCcGJ3dTBMams2VnFZaTNSMzYweVp5ZUZ5UC1NS0I0b3hCNml0UEJRMlRldkwxTkpESHF2Z3RNanNRNHBfRkU1NUVpTlo2UDZlQnBFZlo0aw?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány december 21-én"
+   },
+   "elso": "2026-12-17",
+   "cim_azon": "c9092b274f3a5240"
+  },
+  "c2c8e5f5ae4b5780": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány - Magyar Hírlap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOazM0akFUeWxMN3hkZmY3U1N5c3VROEtCUmEwSW11VWVCN0cxR3RvRkR0aEt3ZDVQLWFQZHM4Tk5QRVA3TmVKY2d6cFg1R1dnUHBOb2QtTFdYWTNnYkZUUUdETUdWZXJ0WnpjcS1Zc1ktOHY1MTNsNHJSczdqZGZoYmZYcHM0UGc1eFVYeQ?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány Magyar"
+   },
+   "elso": "2026-12-17",
+   "cim_azon": "a2f23386175fed6b"
+  },
+  "9ae100c41370e9b9": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány - Hirnavigator",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelVJeW1MaFo1VV9LbEVCdjJKVXlnaVY3REZWTzhGaGo4UDBsNVlqUXdXb3hHTG9IQWhvZVVvdWNvLThpSFZWckczWGtpVEtVQ3F3Nk9vVDBnbjExbzJXVlNsWW44eGlNeXJ1anNKNTdETl81WDJ5d1lqaXA0WFFHejNKdmRmLWc?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány"
+   },
+   "elso": "2026-12-17",
+   "cim_azon": "d004da2fce0e5176"
+  },
+  "1c7d55bdac0d822d": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány december 21-én - Hirnavigator",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGtuYVJXUUJmdl8yUzFiODlBRElzZ2V5cnNZRE9TbEpXdFVzcHRFZU5aTmt4R0RWa3VPU2x5a2cwYmR3bkFQNjdDM3F0dUJiWnlhcGZTTHVtR1ZOcEtyS1hCb0RBV2RCbHdWMXlkemo5YkkzUFVoSmY0R21ELUxVSDBsZEFFU0hhZkpHRTJ1NFZlbi13T0RpSUFMVQ?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány december 21-én"
+   },
+   "elso": "2026-12-17",
+   "cim_azon": "da095af4908a0011"
   }
  },
  "hibak": {
-  "NFSZ": 3,
-  "Google Hírek: technológiai fejlesztés pályázat": 1,
-  "Google Hírek: pályázat mikrovállalkozás": 1
+  "NFSZ": 4,
+  "Csepel.hu": 1
  }
 }
