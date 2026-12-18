@@ -1,11 +1,14 @@
 {
  "latott": [
+  "089c0cc8f9e506ac",
   "18ab6b1d8008639b",
   "1c7d55bdac0d822d",
   "1fbc413656624a2c",
   "20db5d5b0ea33224",
+  "2281ad55ac0ccf10",
   "2347f0b3081f268f",
   "235d9523b009138c",
+  "28efbcdeb7521705",
   "2f09de5b1223f6e0",
   "30f3a373f4110a16",
   "312c9ff7e862c3e2",
@@ -18,12 +21,16 @@
   "5bf028d37f38127b",
   "6c66d89ca1fcf164",
   "6e18efda931ebc34",
+  "722e4d5cbc2f8cb3",
   "7318357dd5788f92",
   "7567a9a7277d8ff6",
+  "81d29566a0cba2c2",
+  "883cfec9ff81d04b",
   "8daef1a876313ac0",
   "918948b66fd445f4",
   "9ae100c41370e9b9",
   "a9db484f1fc80806",
+  "acb3ebe66d183ae8",
   "b1bf349b0388ef51",
   "c11e0024db4223fd",
   "c2c8e5f5ae4b5780",
@@ -894,10 +901,129 @@
    },
    "elso": "2026-12-17",
    "cim_azon": "da095af4908a0011"
+  },
+  "2281ad55ac0ccf10": {
+   "cim": "DBR vagy keretmegállapodás? Mikor kötelező ajánlatot tenni?",
+   "link": "https://napitender.hu/dbr-vagy-keretmegallapodas/",
+   "forras": "Napitender",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Mikor csatlakozhat utólag, és mikor kötelező ajánlatot tennie? A DBR és a keretmegállapodás közti különbségek táblázatban, egy 240 monitoros"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "e5029dc2f77154f2"
+  },
+  "089c0cc8f9e506ac": {
+   "cim": "PÁLYÁZATI FELHÍVÁS Kecskemét Megyei Jogú Város Önkormányzata Közgyűlése állandó bizottságai nem önkormányzati képviselő tagjának történő jelentkezésre vonatkozó",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUUo3R2RVQ29kY0JJczd4ZVNHdXVETm5SbWk3M1pUNjNFRkdod1hJSlZnRGNuUGFqajBpUE1JLXVNNlhTSU9SSEhFOGI3eHc2NlNJdVBDYmx0YUZPWkx4dHBhRHJDRUk4SjJ5ZjlvN0RGcXp0UzNaYUtlcjlQV2ZQSVBRbGRQb3NiNXRPdC12RUdjeUhCQThrWHd1TkpuMXFGLWt2NTUtNVZUcFNTTDRWVkUzNEJILWNKeG1CUGtucFc3VnZpVFExYm5xMlBJcnlZS2NIZlVCV0VmRmREYmUxLXpPdFdnWnBjYXRibUFzckl1eDJZMGlIcmV3QjFLc3pwbzRQRmhtbFgwTTdsZFlOel9paw?oc=5",
+   "forras": "Google Hírek: pályázati felhívás",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "PÁLYÁZATI FELHÍVÁS Kecskemét Megyei Jogú Város Önkormányzata Közgyűlése állandó bizottságai nem önkormányzati képviselő tagjának történő jelentkezésre vonatkozóan | Kecskemét"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "feaa2d39ab5ad4df"
+  },
+  "acb3ebe66d183ae8": {
+   "cim": "Már lehet jelentkezni a Hangfoglaló jövő évi pályázatára - Kultúra.hu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUExSUzI0WjZXS2IycHBaQkNwMVkxTWMzdVpzWVhqVXdsTXNDYktsbWZVRFgteEw1enFHQ2JJZXBncHBRSlZoMTFSSWFxSzl3dzVfanRFRGFyT1VIOUF6RXZzUlB6VFE4REZCVnoyNU02Ti1VdkJoY3o0ZW1WQm5sTXRjUXlabWxvWE5DNA?oc=5",
+   "forras": "Google Hírek: NKA pályázat",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Már lehet jelentkezni a Hangfoglaló jövő évi pályázatára"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "99a25b822e729320"
+  },
+  "28efbcdeb7521705": {
+   "cim": "Újabb szélerőmű-pályázatot hirdet a kormány - AzÜzlet",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5neFBzTGd1MTV5Y1RUb09zZUtRTU1Nb0N2OTJ1M2lUSW5FT0t6bG5fczNpNzdPRHQwSXJjQlM3ZHM1eURZWWx5NndLdFozY3I4dTdmTVBxNDZoUEZ3d0oybWlRNlU3ZWZndzJsX1ZmUTg?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű-pályázatot hirdet a kormány"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "c73c673fe976af00"
+  },
+  "81d29566a0cba2c2": {
+   "cim": "Újabb szélerőmű pályázatot hirdet hirdet a kormány - Hirnavigator",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzJrMzdYZmFtanM5YmdUU0Q3c3FxeTFtQ24wRDh4NHdNVlEzUTdwQTVveXd0TG1pZU9UdWVfWlBTMUh0eHFfaG1VQldnb1pBbFlDTGtlREQ2YnFCR28yYzVmT1VlQ1Y1MEhRNGxXdDBURTltcmc4UEVtTjFLNW9FakI1X3gycS1jNnhKaU9ra3E?oc=5",
+   "forras": "Google Hírek: főváros pályázatot hirdet",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újabb szélerőmű pályázatot hirdet hirdet a kormány"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "58f7b3ac1f85c852"
+  },
+  "883cfec9ff81d04b": {
+   "cim": "Vizsgálat indul a Demján-tőkeprogramnál, jóváhagyás után is pénz nélkül maradtak cégek - Portfolio.hu",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaktOUUY1ZFZBWFdoeHhWQm81NVU5M01zN2N5TG1mU21XV1VFaThYSDY3RmZNNFBBOU1lOXdESHAtZUw5bUtpaHIxYW10ZTRNdUhrY3BHV2xPVDBiYl9NYWJMd1BYM0paYTNwS3NpQ3dwOWwwd3oxUWdMRlNTUnJ4WEVjWGtMQ2lRQ3g5cFI4Ri1YWklQQ0xyMU54Qy1fa0x3ckczSmNXU2RVMnJ2NEhuS0ExeEZKbFFFWUZmazR3a0ZTN19EMVZUdkVuYV9kVk5p?oc=5",
+   "forras": "Google Hírek: Demján Sándor program",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Vizsgálat indul a Demján-tőkeprogramnál, jóváhagyás után is pénz nélkül maradtak cégek"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "cbc1f9be563810b8"
+  },
+  "722e4d5cbc2f8cb3": {
+   "cim": "Vizsgálat indul a Demján Sándor Tőkeprogram miatt - Forbes Magyarország",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHZ6cnJHODdIYU5LR3dEcnB5dlF0aHZMZTJPbVdyMTdaSjB4bEhibmZvUkpQR1JpZzNTQXdzYnloNjMwcWh3YkwxbGpsa2FGZVJqUW9sWi0xcVFtdDRaNHZKdWdobnI5QkZoUmxFdTMxZS1OZkN3WWJfbmIxMmp3cUs0cWphSEVpYVhnTS13?oc=5",
+   "forras": "Google Hírek: Demján Sándor program",
+   "profilok": [
+    "allami",
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Vizsgálat indul a Demján Sándor Tőkeprogram miatt Forbes"
+   },
+   "elso": "2026-12-18",
+   "cim_azon": "c54d7d4c8eda0ad7"
   }
  },
  "hibak": {
-  "NFSZ": 4,
-  "Csepel.hu": 1
+  "NFSZ": 5
  }
 }
