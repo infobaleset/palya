@@ -38,6 +38,7 @@
   "c65d3813ddfb8dbc",
   "c951bb1ad61c2b2e",
   "c9a6559575ffdbd7",
+  "cc7808d5939189b3",
   "cceeba201466d920",
   "d0f93127cdfd74f8",
   "d366b5576d93b592",
@@ -1021,9 +1022,27 @@
    },
    "elso": "2026-12-18",
    "cim_azon": "c54d7d4c8eda0ad7"
+  },
+  "cc7808d5939189b3": {
+   "cim": "Kárpát-medencei Tehetségkutató Alapítvány program 2026. 12. 31. (13 nap)",
+   "link": "https://pafi.hu/p/karpat-medencei-tehetsegkutato-alapitvany-program",
+   "forras": "PAFI",
+   "profilok": [
+    "nonprofit"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "A Kárpát-medencei Tehetségkutató Alapítvány tehetségeket támogató programja első lépéseként várja olyan, Kárpát-medencei, kiemelkedő tehetségű, 14 és 30 év"
+   },
+   "elso": "2026-12-19",
+   "cim_azon": "47f4c09a82ac8db5"
   }
  },
  "hibak": {
-  "NFSZ": 5
+  "NFSZ": 6,
+  "NKFIH": 1
  }
 }
