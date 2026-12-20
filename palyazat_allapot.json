@@ -19,6 +19,7 @@
   "5283e0220eae4d54",
   "52f0a960b968742a",
   "5bf028d37f38127b",
+  "60848bee4b91e262",
   "6c66d89ca1fcf164",
   "6e18efda931ebc34",
   "722e4d5cbc2f8cb3",
@@ -1039,10 +1040,26 @@
    },
    "elso": "2026-12-19",
    "cim_azon": "47f4c09a82ac8db5"
+  },
+  "60848bee4b91e262": {
+   "cim": "Évi 750 ezer forint ösztöndíjra pályázhatnak a tanárok - Haszon Magazin",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XT1NTaWdIdXdUdTJlY0lYd0R5MjFUM050OG5rVXlud2JfTFY2cTVMNlNuQkVJdFQ3UElQbDB4cnFIRkRoRTZUSE1QOEVBb0tybk9oeWNScy05c1NH?oc=5",
+   "forras": "Google Hírek: pályázat pedagógus",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Évi 750 ezer forint ösztöndíjra pályázhatnak a tanárok Haszon"
+   },
+   "elso": "2026-12-20",
+   "cim_azon": "078f1413389b3fb0"
   }
  },
  "hibak": {
-  "NFSZ": 6,
-  "NKFIH": 1
+  "NFSZ": 7
  }
 }
