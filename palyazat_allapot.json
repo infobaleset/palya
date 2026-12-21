@@ -15,7 +15,10 @@
   "33cd51d188f82831",
   "40eb0a7a701ee5ae",
   "480f4dc4f456bb98",
+  "486a6d3fef88b086",
+  "4c705d7f9f558d86",
   "51002221177a7f4a",
+  "518dad1e93b8045b",
   "5283e0220eae4d54",
   "52f0a960b968742a",
   "5bf028d37f38127b",
@@ -32,6 +35,7 @@
   "9ae100c41370e9b9",
   "a9db484f1fc80806",
   "acb3ebe66d183ae8",
+  "b042fb09cc83c339",
   "b1bf349b0388ef51",
   "c11e0024db4223fd",
   "c2c8e5f5ae4b5780",
@@ -54,6 +58,7 @@
   "e2ae99366cd2962b",
   "e60f8f0883f41dc9",
   "ea95b0d39e500565",
+  "f2577317e2567954",
   "fb30c41548a60adb",
   "fb75a510d5555fca",
   "fd41146fe0ccfa26"
@@ -1057,9 +1062,80 @@
    },
    "elso": "2026-12-20",
    "cim_azon": "078f1413389b3fb0"
+  },
+  "4c705d7f9f558d86": {
+   "cim": "Nemzeti Bajnokok - Zöld és digitális átállást célzó egyműveletes kombinált Hitelprogram / GINOP Plusz- 1.4.5-25 2026. 12. 31. (11 nap)",
+   "link": "https://pafi.hu/p/nemzeti-bajnokok-zold-es-digitalis-atallast-celzo-egymuveletes-kombinalt-hitelprogram-ginop-plusz-145-25",
+   "forras": "PAFI",
+   "profilok": [
+    "allami",
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Kik pályázhatnak": "kifizetést teljesíteni. 7. Saját forrás A minden állami forrástól mentes Saját Forrás minimálisan elvárt mértéke a Projekt",
+    "Mire fordítható": "legalább 10%-a, regionális beruházási támogatással érintett költségtételek vonatkozásában az elszámolható költségek legalább 25%-a, amelynek felhasználását a Végső"
+   },
+   "elso": "2026-12-21",
+   "cim_azon": "4e74f02d12ccbca0"
+  },
+  "486a6d3fef88b086": {
+   "cim": "Korábban sokan kimaradtak, most újra pályázhatnak az önkormányzatok - Infostart",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RPMTdlMWZqWFZDNUk2NEozbVhqTU9sNVI5OG9jM0RNNF9FanN3dHVsdFdhckRfOVI0SlpidlVCUDlDV21nLVZyWnhHTDdySjFxbTg2bW5OMUNoUTBrN1dsNkFyR3JGTnUwS3J0aVpWTE9uNnVQUUZBbmtnd2NPa180ZlIwT2dSakFqZ1RzaUVBZjlVUzY3Y3YyRHJlcEhjTzVmRV9EcXQ5MXM?oc=5",
+   "forras": "Google Hírek: Fővárosi Önkormányzat pályázat",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Korábban sokan kimaradtak, most újra pályázhatnak az önkormányzatok"
+   },
+   "elso": "2026-12-21",
+   "cim_azon": "ca1013deb43d5fa5"
+  },
+  "518dad1e93b8045b": {
+   "cim": "Azbesztügy: kiírták az új pályázatot, újabb 2,3 milliárd forintra pályázhatnak az önkormányzatok - savariaforum.hu",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFZBYlR2eVZSR3pvWU1RV2Z2dWVVUWEyb2g4dThsU2F4V0treFktNXBxRUMyRXloZGduRkMyaFJUOHQzUE9ORF9yQzZaMXhNalFTcE1Lc0wtUkwzelVQRUltUWR5b29EcTNjQklheG9GWTZyWi1zM21EUVNLZlNCUlVuR1NTRUxTVFNPamNYRG1oUV9QTHpHMk1GMzVSb1VGSXUtZ3lIOGtNclZCUVlEWmdtbzBhNEtPSi1jNDg0b1lBeVNGRFZJdA?oc=5",
+   "forras": "Google Hírek: Fővárosi Önkormányzat pályázat",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Azbesztügy: kiírták az új pályázatot, újabb 2,3 milliárd forintra pályázhatnak az önkormányzatok"
+   },
+   "elso": "2026-12-21",
+   "cim_azon": "21a23c5a4bd26fd7"
+  },
+  "f2577317e2567954": {
+   "cim": "Újra pályázhatnak az önkormányzatok azbesztmentesítésre - https://www.globalhir.hu/",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVNnTV9jTFl5QU42TGtmTDdkVjRyenV4dzBoY0VrZUVrbU5DOGhZTmhpMzhDWkJXeFZTekZxNGN4TXd4REhTRTNQTTZXZnNRcFJoQUdHaUFhbmk2TUJyaGI0U0R5dEVGcEM3MVhzdnRBcmo4RmVJS1pPRnBKNlI1LU9BMl90cUx3ejJoWXdPMkpoU3hhNWFv?oc=5",
+   "forras": "Google Hírek: Fővárosi Önkormányzat pályázat",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Újra pályázhatnak az önkormányzatok azbesztmentesítésre"
+   },
+   "elso": "2026-12-21",
+   "cim_azon": "68f64f5f7f2c68fd"
   }
  },
  "hibak": {
-  "NFSZ": 7
+  "NFSZ": 8,
+  "NKFIH": 1
  }
 }
