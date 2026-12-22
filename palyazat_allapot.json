@@ -28,11 +28,16 @@
   "722e4d5cbc2f8cb3",
   "7318357dd5788f92",
   "7567a9a7277d8ff6",
+  "7ff5c4b95b7dd38e",
   "81d29566a0cba2c2",
   "883cfec9ff81d04b",
+  "893db0796328d16f",
   "8daef1a876313ac0",
   "918948b66fd445f4",
+  "9883dfba8461bca5",
+  "9a6df38ee9025b76",
   "9ae100c41370e9b9",
+  "9e5347a6b7a50a96",
   "a9db484f1fc80806",
   "acb3ebe66d183ae8",
   "b042fb09cc83c339",
@@ -56,6 +61,7 @@
   "db6a7353295b6dd3",
   "e0ac440c6a7877c5",
   "e2ae99366cd2962b",
+  "e5a448dc98797760",
   "e60f8f0883f41dc9",
   "ea95b0d39e500565",
   "f2577317e2567954",
@@ -1132,10 +1138,79 @@
    },
    "elso": "2026-12-21",
    "cim_azon": "68f64f5f7f2c68fd"
+  },
+  "9a6df38ee9025b76": {
+   "cim": "Akkreditált intézmények költségvetés igénylő pályázata a szakképzési szektorban (KA121-VET)",
+   "link": "https://pafi.hu/p/akkreditalt-intezmenyek-koltsegvetes-igenylo-palyazata-a-szakkepzesi-szektorban-ka121-vet",
+   "forras": "PAFI",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "2027.02.18.",
+   "hatarido_iso": "2027-02-18",
+   "osszefoglalo": {
+    "Cél": "Ebben a pályázattípusban kizárólag Erasmus-akkreditációt elnyert szervezetek pályázhatnak. Az akkreditáció érvényességi ideje alatt saját szektorukban egyszerűsített módon juthatnak pénzügyi támogatáshoz a mobilitási pályázati kategórián (KA1) belül.",
+    "Mire fordítható": "tevékenységek Munkatársak mobilitása szakmai látogatás (2–60 nap) oktatási vagy képzési tevékenység ellátása (2–365 nap) kurzusok és képzések (2–10 nap) Tanulók mobilitása szakképzési szakmai versenyen való részvétel (1–10 nap) szakképzésben részt vevő tanulók"
+   },
+   "elso": "2026-12-22",
+   "cim_azon": "b018fc5735615fb0"
+  },
+  "e5a448dc98797760": {
+   "cim": "Pályázati felhívás Nemzeti Sportfejlesztési és Módszertani Intézet főigazgatói beosztására - Magyarország Kormánya",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbGtCVDE1MFEzRkxuRm5FNUxaSFpGb0h6XzA3aGVJQ2lXV0N0NWVOLWR1UlhLaTJWY1RFVm5ranlHSkg2SWdTMzhZbGp4Z0NSTEg0VjR5R0Etd1JuTW03NTYxQVB3VWN5TnF1M3ZsbjdoLXRhWG8xMG5MM2p4ckhRa0tpNXI1MlotLXFXeFdGdE9KbGRuXzM2NWJfUFR1cllHNUNodl9jSU1XR2Z5MjJIWHlYVGVLdjM5YThULU9ULU9FMFU2SXF4X0FxWXJMX1pjc2NCTkhYQTFMZng2N0E?oc=5",
+   "forras": "Google Hírek: pályázati felhívás",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Pályázati felhívás Nemzeti Sportfejlesztési és Módszertani Intézet főigazgatói beosztására Magyarország"
+   },
+   "elso": "2026-12-22",
+   "cim_azon": "b90234609e3603a4"
+  },
+  "7ff5c4b95b7dd38e": {
+   "cim": "Azbeszt-ügy - Ismét pályázhatnak az önkormányzatok a mentesítésre, 2,288 milliárd a kalapban - VAOL",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXlaVjhYU0d1OHJGS2haeUJKeUx6ZEJJMC1YUlh4b3FFcW5JR3dWalhWcFJpOTRYRU5FaFpPMTVzcWFLRHVubWVqQmxwbDl5RVhPVmd0alJIWVRqNTZfbWxhMjExQWcxMFhNMExNTF9VU09oalpOaVpFbkJGbDZLMHM4ZUppWHlxbFhfTDRwTUNqY25RVFE?oc=5",
+   "forras": "Google Hírek: pályázati felhívás",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Azbeszt-ügy - Ismét pályázhatnak az önkormányzatok a mentesítésre, 2,288 milliárd a kalapban"
+   },
+   "elso": "2026-12-22",
+   "cim_azon": "fb0f4b2285b0a70f"
+  },
+  "9883dfba8461bca5": {
+   "cim": "Hét csepeli család karácsonyát tették könnyebbé támogatással",
+   "link": "https://csepel.hu/het-csepeli-csalad-karacsonyat-tettek-konnyebbe-tamogatassal.html",
+   "forras": "Csepel.hu",
+   "profilok": [
+    "helyi"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "A kezdeményezést a Közösen Csepelért Polgári Egyesület és Csepel Önkormányzata közösen valósította meg. A támogatás keretében mind a"
+   },
+   "elso": "2026-12-22",
+   "cim_azon": "8bfcbe3858aad28e"
   }
  },
  "hibak": {
-  "NFSZ": 8,
-  "NKFIH": 1
+  "NFSZ": 9,
+  "NKFIH": 2
  }
 }
