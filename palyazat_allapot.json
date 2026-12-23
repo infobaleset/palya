@@ -23,6 +23,7 @@
   "52f0a960b968742a",
   "5bf028d37f38127b",
   "60848bee4b91e262",
+  "652389ba86271302",
   "6c66d89ca1fcf164",
   "6e18efda931ebc34",
   "722e4d5cbc2f8cb3",
@@ -1207,10 +1208,27 @@
    },
    "elso": "2026-12-22",
    "cim_azon": "8bfcbe3858aad28e"
+  },
+  "652389ba86271302": {
+   "cim": "Belföld - Több milliárdot fordítanak azbesztmentesítésre, februárig pályázhatnak az önkormányzatok - Index.hu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa19RM2ZPbkVRWFlqYVQ0UGtEZjhIdDBOb3pDb0ZYaC16bC1wNnoyVEo1amtPSW1JQW9DQU9RSmFBMm0xZURad1JobFhuMllyZXlGbWpyMGpnMmkzVkNDeFUzTl9TQ0tiQTdHZlRDRGJoeVZkb25iUWYyUzk4UG1WSlM1NDJob3JPRHN4dw?oc=5",
+   "forras": "Google Hírek: pályázati felhívás",
+   "profilok": [
+    "allami"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Belföld - Több milliárdot fordítanak azbesztmentesítésre, februárig pályázhatnak az önkormányzatok"
+   },
+   "elso": "2026-12-23",
+   "cim_azon": "5844dce688a923d2"
   }
  },
  "hibak": {
-  "NFSZ": 9,
-  "NKFIH": 2
+  "NFSZ": 10,
+  "Csepel.hu": 1
  }
 }
