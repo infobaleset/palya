@@ -30,6 +30,7 @@
   "7318357dd5788f92",
   "7567a9a7277d8ff6",
   "7ff5c4b95b7dd38e",
+  "8104431b36c80d32",
   "81d29566a0cba2c2",
   "883cfec9ff81d04b",
   "893db0796328d16f",
@@ -1225,10 +1226,27 @@
    },
    "elso": "2026-12-23",
    "cim_azon": "5844dce688a923d2"
+  },
+  "8104431b36c80d32": {
+   "cim": "Átalakul az NKA és a kulturális támogatások rendszere – Új korszak indul a kultúrpolitikában - Színház.online",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1FNdlJTZUszSGZRWXJLWms0V0RCQktlTFhCOXlKeFdpczVMdlp5WTBYRVBpNDJPRDNPb3NvRkVRMjZybjFCNzZfaF81WW0zNV9YSUNlYS11RVM1Wjk0QVl3VHF0c2lPM2ZocXN6Qzh5Y2xNNmFmSGZNamhMeFI1dUw5ZHNpTURn?oc=5",
+   "forras": "Google Hírek: NKA pályázat",
+   "profilok": [
+    "media"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Átalakul az NKA és a kulturális támogatások rendszere – Új korszak indul a kultúrpolitikában"
+   },
+   "elso": "2026-12-24",
+   "cim_azon": "31107d9441349047"
   }
  },
  "hibak": {
-  "NFSZ": 10,
-  "Csepel.hu": 1
+  "NFSZ": 11,
+  "Google Hírek: technológiai fejlesztés pályázat": 1
  }
 }
