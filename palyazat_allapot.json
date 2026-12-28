@@ -32,6 +32,7 @@
   "7ff5c4b95b7dd38e",
   "8104431b36c80d32",
   "81d29566a0cba2c2",
+  "828344065c85434c",
   "883cfec9ff81d04b",
   "893db0796328d16f",
   "8daef1a876313ac0",
@@ -1243,10 +1244,27 @@
    },
    "elso": "2026-12-24",
    "cim_azon": "31107d9441349047"
+  },
+  "828344065c85434c": {
+   "cim": "Ötmilliárdra pályázhatnak a közép-magyarországi kkv-k - Economx",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1ZtWEdDNkxaOW51M00tUzRnUHB2TTdLbjBMaGo5OW90bjRfZHZlZkhCY2pzak5QU3ZJRVM1NzFnSkZHWFJ1YkZkZ3VzYk1hMHVsempEeS1xZm1haW5tTmlsb1pIbDlLU2RVaGNVUmoxbjJubFFZTkt3U1BlbmR3bk5OT1M5NWFicS1obEVtN0xrd0JjODVxRUluZEN2MUFzUFBKeVQxNXltZw?oc=5",
+   "forras": "Google Hírek: pályázat mikrovállalkozás",
+   "profilok": [
+    "vallalkozas"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Ötmilliárdra pályázhatnak a közép-magyarországi kkv-k"
+   },
+   "elso": "2026-12-28",
+   "cim_azon": "28383935f1e9f216"
   }
  },
  "hibak": {
-  "NFSZ": 14,
-  "NKFIH": 1
+  "NFSZ": 15,
+  "NKFIH": 2
  }
 }
