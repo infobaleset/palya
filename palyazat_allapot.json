@@ -45,6 +45,7 @@
   "acb3ebe66d183ae8",
   "b042fb09cc83c339",
   "b1bf349b0388ef51",
+  "b3fd41e56fdc58e4",
   "c11e0024db4223fd",
   "c2c8e5f5ae4b5780",
   "c46ca96eb53f5b74",
@@ -53,6 +54,7 @@
   "c9a6559575ffdbd7",
   "cc7808d5939189b3",
   "cceeba201466d920",
+  "cd61b43ac6bb0934",
   "d0f93127cdfd74f8",
   "d366b5576d93b592",
   "d3fd87a716b9030f",
@@ -1261,10 +1263,46 @@
    },
    "elso": "2026-12-28",
    "cim_azon": "28383935f1e9f216"
+  },
+  "cd61b43ac6bb0934": {
+   "cim": "Az Anyanyelvi Kultúra Kollégiuma nyílt pályázati felhívása 2027. 01. 05. (5 nap)",
+   "link": "https://pafi.hu/p/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa",
+   "forras": "PAFI",
+   "profilok": [
+    "media",
+    "muszaki"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ vissza nem térítendő, önrész nem derül ki",
+   "hatarido": "2027.01.05.",
+   "hatarido_iso": "2027-01-05",
+   "osszefoglalo": {
+    "Cél": "1. pályázati cél (501108/391): könyvkiadók szervezésében megvalósuló, magas színvonalú irodalmi és olvasásnépszerűsítő rendezvénysorozatok, amelyek a kortárs magyar irodalom és a gyermekirodalom sokszínűségét népszerűsítik, vagy egyedi rendezvények és olvasásn",
+    "Kik pályázhatnak": "nevére és székhelyére kiállított, záradékolt számlák és banki teljesítést igazoló bizonylatok; 200 000 Ft feletti beszerzésnél írásos megrendelés/szerződés; a megbízási- és tiszteletdíj szerződések; idegen nyelvű bizonylatok tartalmi fordítása; külföldi pénzne"
+   },
+   "elso": "2027-01-01",
+   "cim_azon": "09f1a2d39354ac77"
+  },
+  "b3fd41e56fdc58e4": {
+   "cim": "PÁLYÁZATI KIÍRÁS civil szervezetek részére az Alapjogi Fórum működésében való részvételre 2027. 01. 05. (5 nap)",
+   "link": "https://pafi.hu/p/palyazati-kiiras-civil-szervezetek-reszere-az-alapjogi-forum-mukodeseben-valo-reszvetelre",
+   "forras": "PAFI",
+   "profilok": [
+    "nonprofit"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "2027.01.05.",
+   "hatarido_iso": "2027-01-05",
+   "osszefoglalo": {
+    "Cél": "A pályázat célja, hogy civil szervezetek csatlakozhassanak az Alapjogi Fórumhoz, ahol tanácskozási joggal rendelkező állandó meghívottként, valamint tematikus munkacsoportok tagjaiként működhetnek közre. A Fórum célja az alapvető jogok magyarországi érvényesül"
+   },
+   "elso": "2027-01-01",
+   "cim_azon": "f649b0cda4e89792"
   }
  },
  "hibak": {
-  "NFSZ": 18,
-  "Csepel.hu": 1
+  "NFSZ": 19,
+  "Csepel.hu": 2
  }
 }
