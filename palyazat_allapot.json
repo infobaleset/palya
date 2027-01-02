@@ -5,6 +5,7 @@
   "1c7d55bdac0d822d",
   "1fbc413656624a2c",
   "20db5d5b0ea33224",
+  "21aaebe4cfcf4492",
   "2281ad55ac0ccf10",
   "2347f0b3081f268f",
   "235d9523b009138c",
@@ -72,6 +73,7 @@
   "f2577317e2567954",
   "fb30c41548a60adb",
   "fb75a510d5555fca",
+  "fce91ae232ea600f",
   "fd41146fe0ccfa26"
  ],
  "tetelek": {
@@ -1299,10 +1301,44 @@
    },
    "elso": "2027-01-01",
    "cim_azon": "f649b0cda4e89792"
+  },
+  "fce91ae232ea600f": {
+   "cim": "Az Épített Örökség Kollégiuma nyílt pályázati felhívása 2027. 01. 06. (5 nap)",
+   "link": "https://pafi.hu/p/az-epitett-orokseg-kollegiuma-nyilt-palyazati-felhivasa-3",
+   "forras": "PAFI",
+   "profilok": [
+    "muszaki"
+   ],
+   "onresz": 3,
+   "onresz_sor": "🔴 50% önrész",
+   "hatarido": "2027.01.06.",
+   "hatarido_iso": "2027-01-06",
+   "osszefoglalo": {
+    "Cél": "A pályázat célja a műemlék épületek és építmények állagmegóvásának, részleges vagy teljes helyreállításának, felújításának, valamint a műemlékek elválaszthatatlan részét képező képzőművészeti alkotások restaurálásának támogatása. Ki pályázhat?",
+    "Támogatás": "100.000.000 Ft Igényelhető támogatás: maximum 8.000.000 Ft Támogatási intenzitás: legfeljebb 50% Támogatás formája: vissza nem térítendő támogatás Határidők Beadási határidő: 2027. január 6. éjfél Mit kell benyújtani? Műemlékek állagmegóvására, helyreállításár"
+   },
+   "elso": "2027-01-02",
+   "cim_azon": "23e1b55a49731df9"
+  },
+  "21aaebe4cfcf4492": {
+   "cim": "Január közepéig pályázhatnak a berekfürdői civil szervezetek, mutatjuk mire kérhetnek támogatást - SZOLJON",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWURzMDFlZ3c0NUtnZTlMa1RaQlYtOWVtVnZ1dmt6YkJpdmYyamdQUVRvQTlsaGItT284YUoyQ3JBZERFYVp3dFU2R2tJQThFMi15TFhoejJkUnl6S2VuX3pkYVV3NnFFdm5iZTR3Z3BxQnB5RXJ2Q1o5a043cXk1dzhTdUpTRXNNd0R6Rw?oc=5",
+   "forras": "Google Hírek: pályázat civil szervezet",
+   "profilok": [
+    "nonprofit"
+   ],
+   "onresz": 2,
+   "onresz_sor": "⚪ önrész nem derül ki",
+   "hatarido": "",
+   "hatarido_iso": null,
+   "osszefoglalo": {
+    "Röviden": "Január közepéig pályázhatnak a berekfürdői civil szervezetek, mutatjuk mire kérhetnek támogatást"
+   },
+   "elso": "2027-01-02",
+   "cim_azon": "984afee36a1dacea"
   }
  },
  "hibak": {
-  "NFSZ": 19,
-  "Csepel.hu": 2
+  "NFSZ": 20
  }
 }
